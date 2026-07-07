@@ -1,0 +1,6 @@
+{
+  "name": "Pakistan Business Consultancy & Compliance Agency",
+  "description": "Premium, trustworthy corporate portal providing comprehensive tax filing, SECP company registration, trademark, bookkeeping, and digital compliance services in Pakistan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
